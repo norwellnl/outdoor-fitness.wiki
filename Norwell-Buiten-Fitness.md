@@ -3,6 +3,7 @@ In de grote prospectieve community-based studie van oudere Amerikanen, werd een 
 Onder leiding van de senior auteur Dariush Mozaffarian, de Tufts University onderzoekers vonden dat na correctie voor andere risicofactoren en leefstijl gedrag, die meer actief waren, hadden significant lagere risico van toekomstige hartaanvallen en beroertes.
 
 Volwassenen die in een tempo (mph) liep sneller dan drie mijl per uur had een 50 procent, 53percent, 50percent lager risico van coronaire hartziekte (CHD), beroerte en de totale CVD, respectievelijk, in vergelijking met degenen die met een snelheid van minder liep dan twee mph.
+[Buiten Fitness](www.norwell.nl) stations zijn gratis en toegankelijk voor iedereen
 
 ![outdoor fitness](http://norwell.nl/images/norwell_logo_1.png)
 
